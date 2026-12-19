@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function showMsg(){
+            document.write('hello user')
+        }
+    </script>
+
+    <script>
+        function add(a,b){
+            return a+b
+        }
+
+
+        let result=add(5,10)
+        document.write(result)
+    </script>
+
+
+     
+</head>
+<body>
+    <input type="button" value="showMsg" onclick="showMsg()">
+    <script>
+        (function(){
+            document.write('this fun is self-invoking')
+        })()
+     </script>
+    
+</body>
+</html>
