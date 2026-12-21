@@ -10,7 +10,62 @@
         const add=(a,b)=> a+b
         console.log(add(3,4))
 
-        
+        const mul=x => x*x
+        console.log(mul(5))
+
+        const sayhello=() => 'hello student!'
+        console.log(sayhello())
+
+        const square=(a,b) => {
+            const result=a*b
+            return result
+        }
+        console.log(square(2,8))
+
+
+        const newfun=(p)=> `value=${p}`
+        console.log(newfun(5))
+    </script>
+
+    <script>
+        function fun(a,b,...c){
+            console.log(`${a} ${b}`)
+            console.log(c)
+            console.log(c[0])
+            console.log(c.length)
+            console.log(c.indexOf('pqr'))
+            console.log(c.indexOf('abc'))
+           
+
+        }
+        fun('abc','xyz','pqr','mno','stu')
+    </script>
+
+    <script>
+        let fruits=['apple','banana']
+        let newfruits=[...fruits,'orange','mango']
+        console.log(newfruits)
+
+        let student={
+            name: 'ali',
+            age:28
+        }
+        let newstudent={
+            ...student,
+            city:"AHEMDABAD"
+        }
+        console.log(newstudent)
+    </script>
+
+    <script>
+        function multiply(a,b=2){
+            return a*b
+        }
+
+        let num1=multiply(5)
+        console.log(num1)
+        let num2=multiply(5,6)
+        console.log(num2)
     </script>
 </body>
 </html>
