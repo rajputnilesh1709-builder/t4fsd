@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- write an es6 js program to calculate final amount of product
+     using function with default parameter use prompt to accept
+     cust name and price 
+     2. use confirm to ask whether the cust wants to apply a discount if yes,
+     apply default discount to 10% 
+     3. if no, calculate the bill without discount
+     4.use alert to display cust name,original price and final price -->
+
+     <script>
+        function calculate(price,discount=10){
+            let disamt=price*dis/100
+            let finalamt=price-disamt
+            return finalamt
+        }
+        let n=prompt('enter name')
+        let price=prompt('enter final amount')
+        let choice=confirm('do you want discount?')
+        if (choice==true){
+           let final= calculate(price)
+        }
+        else{
+            let final=calculate(price,0)
+        }
+
+        alert(
+            `name:${name}
+            price:${price}
+            final amount:${final}`
+        )
+     </script>
+</body>
+</html>

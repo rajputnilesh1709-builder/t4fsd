@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- write a js program that displays an alert msg 'welcome user' 
+     when the page loads then display a confi box asking 'do you want to continue'
+     if the user clicks okay, promt the user to enter 2 nos. and calculate the sum of it.
+     display the result in alert box. if the suer clicks cancel display an alert msg 
+     'thank you'  -->
+     <script>
+        function al(){
+            alert('welcome user')
+        }
+        al()
+       
+            var r=confirm('do you want to continue?')
+            if (r==true){
+              var n1=prompt('enter no.1')
+              var n2=prompt('enter no.2')
+              var sum=parseInt(n1)+parseInt(n2)
+              alert('addtion is'+sum)
+
+            }
+            else{
+                alert('thank you')
+            }
+
+        
+     </script>
+</body>
+</html>

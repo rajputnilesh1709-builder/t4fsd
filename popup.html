@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function warn(){
+            alert('this is alert msg')
+            document.write('warning msg')
+        }
+    </script>
+    <input type="button" value="click" onclick="warn()">
+
+    <script>
+    function conf(){
+            var res=confirm('do you want to continue?')
+            if (res==true){
+                document.write('welcome student')
+                return true
+            }
+            else{
+                document.write('thank you')
+                return false
+            }
+        }
+    </script>
+    <input type="button" value="click" onclick="conf()">
+
+
+    <br>
+    <script>
+        function getv(){
+            var res=prompt('enter your name')
+            document.write('hello'+res)
+        }
+    </script>
+    <input type="button" value="click" onclick="getv()">
+</body>
+</html>
