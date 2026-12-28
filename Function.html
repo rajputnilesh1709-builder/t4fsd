@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function showMsg(){
+            document.write("Hello user")
+
+        }
+    </script>
+    <script>
+        function add(a,b){
+            return a+b;
+        }
+
+        let result=add(5,10);
+        document.write(result);
+    </script>
+
+    <script>
+        (function(){
+            document.write("This fun is self-invoking")
+        }
+        )();
+    </script>
+    <script>
+        function info(first,last)
+        {
+            var full=first+" "+last;
+            return full
+        }
+        function hello(){
+            var result=info('xyz','pqr')
+            document.write(result);
+        }
+    </script>
+</head>
+<body>
+    <!-- <input type="button" value="Show Msg" onclick="showMsg()"/> -->
+     <input type="button" value="info" onclick="hello()"/>
+</body>
+</html>

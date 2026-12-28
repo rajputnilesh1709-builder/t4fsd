@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <h2 onclick="alert(this.innerHTML)">Hello</h2>
+</body>
+<div onmouseover="mdown(this)" onmouseout="mup(this)">Click Me</div>
+<script>
+    function mdown(e){
+        e.style.backgroundColor="red";
+        e.innerHTML="Down";
+    }
+    function mup(e){
+        e.style.backgroundColor="blue";
+        e.innerHTML="Up";
+    } -->
+<!-- </script> -->
+
+    <!-- FORM EVENTS -->
+<script>
+    function uppercase(){
+        var a=document.getElementById("demo");
+        a.value=a.value.toUpperCase();
+    }
+    function lower(a){
+        a.value=a.value.toLowerCase();   
+    }
+    function inputText(x){
+        x.style.color ="blue"
+    }
+    function fun(){
+        a=document.getElementById("fname").value
+        alert("Submitted!Welcome"+a);
+    }
+    </script>
+    <form onsubmit="fun()">
+        <input type="text" value="hello" id="demo" onchange="uppercase()"/>
+        <input type="text" value="hello" onfocus="this.style.backgroundColor='yellow'" oninput="inputText(this)"/>
+        <input type="text" value="HELLO" onblur="lower(this)">
+        EnterName:<input type="text" id="fname"/>
+        <input type="submit" value="Submit"/>
+    </form>
+</body>
+
+</html>
