@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- <body>
+    <button onclick="check(event)">click</button>
+    <script>
+        function check(e){
+            alert(e.type)
+        }
+    </script>
+</body> -->
+
+<!-- <body onkeypress="keyCheck(event)">
+    <script>
+        function keyCheck(e){
+            alert('key pressed '+ e.key)
+        }
+    </script>
+</body> -->
+
+<!-- <body>
+    <form onsubmit="stop(event)">
+        <input type="submit" value="submit">
+        
+    </form>
+    <script>
+        function stop(e){
+            e.preventDefaults()
+            alert('submitted')
+        }
+    </script>
+</body> -->
+
+<body>
+    <select onchange="show(event)">
+        <option value="red" >red</option>
+        <option value="blue">blue</option>
+    </select>
+    <script>
+        function show(e){
+            alert(e.target.value)
+        }
+    </script>
+</body>
+</html>  

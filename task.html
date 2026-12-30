@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function mo(a){
+            a.value=a.style.color='yellow'
+        }
+         function mo1(a){
+            a.value=a.style.color='blue'
+        }
+        function f3(a){
+            document.getElementById('demo').innerHTML=new Date();
+        }
+         function f4(){
+          document.getElementById('bs').style.backgroundColor='red'
+        }
+        function f5(){
+             document.getElementById('bs').style.backgroundColor='green'
+        }
+        
+    </script>
+</head>
+<body id="bs">
+    <!-- write js to handle following mouse events:
+     1. if mouse is over heading it should turn yellow and if it goes out it should turn blue
+     2. if find the time button is clicked then display date and time info 
+     3. if button named red is clicked then backgroundcolor should turn red and 
+     if button green is clicked then backgroundcolor should turn green -->
+
+     <h2 onmouseover="mo(this)" onmouseout="mo1(this)">HEADING</h2>
+     <input type="submit" value="find time" onclick="f3(this)">
+     <p id="demo"></p>
+     <input type="submit" value="red" onclick="f4()">
+     <input type="submit" value="green" onclick="f5()">
+
+
+</body>
+</html>

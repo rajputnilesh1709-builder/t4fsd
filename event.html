@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function fun1(id){
+            id.style.backgroundColor='blue'
+        }
+        function fun2(id){
+            id.style.backgroundColor='red'
+        }
+        
+     </script>
+</head>
+<body onkeydown="fun1(this)" onkeyup="fun2(this) ">
+    <script>
+        function down(){
+            document.getElementById('test').style.color='blue'
+        }
+    </script>
+    <p id="test" onclick="down()">click </p>
+
+    <!-- mouse events -->
+     <h2 onclick="alert(this.innerHTML)">hello</h2>
+     <div onmouseover="mdown(this)" onmouseout="mup(this)">click</div>
+     <script>
+        function mdown(e){
+            e.style.backgroundColor='red';
+            e.innerHTML='down'
+
+        }
+
+        function mup(e){
+            e.style.backgroundColor='blue'
+            e.innerHTML='up'
+        }
+     </script>
+
+     <script>
+        function uppercase(){
+            var a=document.getElementById('demo')
+            a.value=a.value.toUpperCase()
+        }
+
+        function lower(a){
+            a.value=a.value.toLowerCase()
+
+        }
+        function inputext(x){
+          x.style.color='blue'
+        }
+        function fun(){
+            a=document.getElementById('frame').value
+            alert('submitted'+a)
+        }
+     </script>
+     <form  onsubmit="fun()">
+        <input type="text " value="hello" id="demo" onchange="uppercase()">
+          <input type="text " value="hello" onfocus="this.style.backgroundColor='yellow'" oninput="inputext(this)">
+          <input type="text" value="HELLO" onblur="lower(this)">
+          enter name: <input type="text" id="frame">
+          <input type="submit" value="submit">
+     </form>
+
+
+     
+</body>
+</html>
