@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        sessionStorage.setItem('username','lj')
+        sessionStorage.setItem('email','ex@gmail.com')
+        console.log('username: ',sessionStorage.getItem('username'))
+        console.log('email: ',sessionStorage.getItem('email'))
+         sessionStorage.removeItem('email')
+       
+       console.log('username: ',sessionStorage.getItem('username'))
+        console.log('email: ',sessionStorage.getItem('email'))
+    //   sessionStorage.clear() #clear all items
+    </script>
+</body>
+</html>

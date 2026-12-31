@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <script>
+        function fun(){
+            // pat=/abc/
+            //pat=/abc/i #capital also allowed
+            // pat=/[abc]/  # a or b or c or combinations
+            // pat=/[^abc]/ #not only a or b or c 
+            // pat=/[0-9]/ # include digits or only digits
+            // pat=/[^0-9]/ # not only digits
+            // pat=/(x|y)/ # x or y or xy 
+            // pat=/^A/i #starting with a 
+            // pat=/Ba*/ #B is compulsory *:0 or multiple times
+            // pat=/t$/i #must end with t
+            // \d [0-9]
+            // \D [^0-9]
+            // \w [A-Za-z0-9_]
+            // \W[^A-Za-z0-9_]
+            // pat=/^\d{10}$/
+            // pat=/^[A-Za-z]+$/ # +=ONE OR MORE TIME DIGIT NOT MATCHED
+
+            u=document.getElementById('t1').value
+            if(pat.test(u)){
+                alert('matched')
+            }
+            else{
+                alert('not matched')
+            }
+        }
+    </script> -->
+
+    <script>
+        function fun(){
+            userpat=/^[_@0-9]/
+            passpat=/^\w{6,12}$/
+            var uname=document.getElementById('t1').value
+            var pass=document.getElementById('p1').value
+            var msg=document.getElementById('test')
+            if(uname.length===0||pass.length===0){
+                msg.innerHTML='must not blank'
+            }
+            else if(userpat.test(uname)){
+                msg.innerHTML='uname must not start with _@ or digit';
+            }
+            else if(!passpat.test(pass)){
+                msg.innerHTML='length must be 6-12';
+            }
+            else{
+                msg.innerHTML='welcome: '+uname
+            }
+        }
+    </script>
+</head>
+<!-- <body>
+    <input type="text" id="t1">
+    <input type="submit" onclick="fun()">
+</body> -->
+
+<body>
+    <!-- write a js to validate username and password 
+     1. password len must be 6 to 12 char and username should not start with -,@ and any number 
+     also both must not be blank  -->
+    <br><br>
+     Name: <input type="text" id="t1"><br>
+     password: <input type="text" id="p1" ><br>
+     <input type="submit" onclick="fun()">
+     <h3 id="test"></h3>
+</body>
+</html>
