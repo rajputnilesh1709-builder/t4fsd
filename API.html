@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function getDog(){
+        fetch('https://dog.ceo/api/breeds/image/random')
+        .then(response=>response.json())
+        .then(data=>{
+            document.getElementById('dog').setAttribute('src',data.message)
+            console.log('image URL:' ,data.message)
+            console.log('status: '+data.status)
+        })
+        .catch(error=>{
+            console.log('error: ',error)
+        })
+    }
+    </script>
+    <button onclick="getDog()"> GET DOG</button>
+    <img id ='dog' width="800">
+</body>
+</html>
